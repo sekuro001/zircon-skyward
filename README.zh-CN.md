@@ -7,6 +7,8 @@
 镜像基于提供的 **OS3.0.305.0.WNOCNXM** 原厂 boot 与 vendor_boot，
 保留原厂内核、设备树及恢复模式驱动。
 
+**适配系统环境：Xiaomi HyperOS 4.0.3.0，Android 17。**（下方 OS3.0.305.0.WNOCNXM 为构建所取的原厂 boot/vendor_boot 基线镜像版本，与本移植运行的目标系统版本不同。）
+
 **当前版本：`v0.5.1-alpha.2`。已完成编译和离线校验，尚未进行实机启动验证。**
 
 [下载实验版](https://github.com/Eason206/zircon-skyward/releases/tag/v0.5.1-alpha.2)

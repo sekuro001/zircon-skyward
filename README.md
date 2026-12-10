@@ -8,6 +8,10 @@ Pro+ (`zircon`)**, synchronized with the complete **Skyward 0.5.1** source from
 **OS3.0.305.0.WNOCNXM** stock boot and vendor_boot images and preserves their
 kernel, device tree and recovery drivers.
 
+**Target system: Xiaomi HyperOS 4.0.3.0, Android 17.** (The OS3.0.305.0.WNOCNXM
+above is the version of the stock boot/vendor_boot images used as the build base,
+which differs from the target system version this port runs on.)
+
 **Current release: `v0.5.1-alpha.2`. Built and verified offline; not boot-tested
 on a phone.**
 

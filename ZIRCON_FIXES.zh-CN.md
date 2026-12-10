@@ -3,6 +3,15 @@
 本分支在 upstream 基础上完成 Redmi Note 13 Pro+（codenamed `zircon`，MTK 天玑 7200）的
 skyward recovery 移植，修复 `/data` 解密、PIN 解锁与第三方工具箱兼容问题。
 
+## 适配系统环境
+
+- **系统**：Xiaomi HyperOS 4.0.3.0
+- **Android 版本**：Android 17
+
+说明：本移植的 skyward recovery 二进制按 SDK 34 目标编译（`prop.default` 中把两处
+`ro.build.version.sdk=33` 等长替换为 `34`），目的是让 skyward 的 IServiceManager 方法号与原厂
+recovery 自带的 servicemanager 匹配；这与设备实际运行的 Android 17 系统并不冲突。
+
 ## 上游与致谢 / Upstream & attribution
 
 - 原始 Skyward 项目：[kirklin/skyward](https://github.com/kirklin/skyward)，采用 GPL-3.0-or-later 许可。
