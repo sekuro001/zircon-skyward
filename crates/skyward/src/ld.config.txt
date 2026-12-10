@@ -1,0 +1,24 @@
+dir.system = /system/bin
+dir.vendor = /vendor/bin
+
+[system]
+additional.namespaces = vndk
+namespace.default.isolated = false
+namespace.default.search.paths = /system/${LIB}:/mnt/system/system/${LIB}:/apex/com.android.runtime/${LIB}/bionic
+namespace.default.permitted.paths = /system/${LIB}:/mnt/system/system/${LIB}:/apex/com.android.runtime/${LIB}/bionic:/vendor/${LIB}
+namespace.default.links = vndk
+namespace.default.link.vndk.shared_libs = libvndksupport.so:libdl_android.so
+namespace.vndk.isolated = false
+namespace.vndk.search.paths = /apex/com.android.vndk.v33/${LIB}
+namespace.vndk.permitted.paths = /apex/com.android.vndk.v33/${LIB}
+
+[vendor]
+additional.namespaces = vndk
+namespace.default.isolated = false
+namespace.default.search.paths = /vendor/${LIB}:/odm/${LIB}:/apex/com.android.vndk.v33/${LIB}:/system/${LIB}:/mnt/system/system/${LIB}:/apex/com.android.runtime/${LIB}/bionic
+namespace.default.permitted.paths = /vendor/${LIB}:/odm/${LIB}:/apex/com.android.vndk.v33/${LIB}:/system/${LIB}:/mnt/system/system/${LIB}:/apex/com.android.runtime/${LIB}/bionic
+namespace.default.links = vndk
+namespace.default.link.vndk.shared_libs = libvndksupport.so:libdl_android.so
+namespace.vndk.isolated = false
+namespace.vndk.search.paths = /apex/com.android.vndk.v33/${LIB}
+namespace.vndk.permitted.paths = /apex/com.android.vndk.v33/${LIB}:/vendor/${LIB}
